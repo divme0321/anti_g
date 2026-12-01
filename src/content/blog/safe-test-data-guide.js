@@ -6,7 +6,7 @@ export default {
   title: 'テストデータに使える予約済みの値一覧: example.com・ドキュメント用IPアドレス・ダミーテキスト',
   description:
     'テストやドキュメントに実在のドメインやIPアドレスを書くと、誤送信や情報漏えいの原因になります。example.comなどの予約済みドメイン、ドキュメント用IPアドレス、ダミーテキストやIDの作り方を一覧にまとめます。',
-  date: '2026-12-02',
+  date: '2026-12-01',
   category: 'リファレンス',
   tags: ['テスト', 'セキュリティ', 'ネットワーク', 'Web開発'],
   relatedTools: ['lorem-ipsum', 'uuid-generator', 'password-generator', 'cidr-calculator'],

@@ -6,7 +6,7 @@ export default {
   title: 'URLスラッグの付け方: 英語と日本語の選び方・区切り文字・変更時のリダイレクト',
   description:
     'ページURLの末尾に付けるスラッグの決め方を解説します。ハイフンとアンダースコアの違い、日本語URLの長所と短所、大文字や末尾スラッシュの統一、公開後に変更するときの301リダイレクトまでを整理します。',
-  date: '2026-12-02',
+  date: '2026-12-01',
   category: '入門ガイド',
   tags: ['URL', 'SEO', 'Web制作', 'Web開発'],
   relatedTools: ['slug-generator', 'url-encoder', 'text-case-converter', 'meta-tag-generator'],

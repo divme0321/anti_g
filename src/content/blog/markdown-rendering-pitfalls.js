@@ -6,7 +6,7 @@ export default {
   title: 'Markdownが意図どおり表示されない原因: 改行・日本語の強調・CommonMarkとGFMの違い',
   description:
     '改行が反映されない、太字の記号がそのまま表示される、リストの入れ子が崩れる。Markdownのよくある表示崩れを原因別に整理し、CommonMarkとGFMの違い、記号をそのまま表示するエスケープ方法をまとめます。',
-  date: '2026-12-02',
+  date: '2026-12-01',
   category: '入門ガイド',
   tags: ['Markdown', 'GitHub', 'ドキュメント'],
   relatedTools: ['markdown-preview', 'markdown-to-text', 'markdown-table-generator'],
