@@ -7,6 +7,7 @@
 
 - Vite + Vanilla JS の静的サイト。`npm run build` で `vite build` → `scripts/build-static.mjs` が走り、**全ルートの完全な静的HTML**・`sitemap.xml`・`feed.xml` を `dist/` に生成する（SEO/AdSense対応の要。SPAではない）。
 - `main` ブランチへの push で Cloudflare Pages が自動デプロイ（ビルド: `npm run build` / 出力: `dist`）。
+- デプロイコマンドの `npx wrangler deploy` は devDependencies に固定した wrangler を使う。最新版を自動で使わせないため、更新するときはバージョンを明示して上げ、デプロイが通ることを確認する。
 - 本番ページは `<html data-prerendered="1">` 付きで配信され、`src/main.js` は共通UI初期化とツールのマウントだけを行う。開発サーバー（`npm run dev`）ではクライアントレンダリングにフォールバックする。
 - テンプレート（`src/templates/*.js`）は **HTML文字列を返す純粋関数**。Node（ビルド時）とブラウザ（開発時）の両方から使われるため、**DOM API（document等）を使ってはいけない**。
 
